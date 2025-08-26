@@ -1,0 +1,166 @@
+body {
+  font-family: "Orator Std", "Arial Narrow", monospace;
+  font-weight: 500;
+}
+.gift-hero {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  padding: 60px 40px;
+  /* min-height: 100vh; */
+  background: linear-gradient(135deg, #fff1db, #f2ebfe, #def2e5);
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.gift-hero-left {
+  flex: 1;
+  padding-left: 16%;
+  z-index: 2;
+}
+
+.gift-hero-left h1 {
+  font-size: 30px;
+  letter-spacing: 3px;
+  font-weight: 500;
+  color: #222222;
+  /* margin-bottom: 20px; */
+}
+
+.gift-hero-left h2 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #222222;
+}
+
+.gift-hero-left p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #222222;
+}
+
+.gift-hero-left button {
+  background: linear-gradient(to right, #e6ccff, #a3c9ff);
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.gift-hero-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  z-index: 1;
+}
+
+.card-stack {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+.card-stack img {
+  position: absolute;
+  /* width: 150px; */
+  width: 500px;
+  border-radius: 10px;
+}
+
+.card-stack .main-card {
+  position: absolute;
+  left: 80px;
+  top: 40px;
+  width: 220px;
+  z-index: 3;
+}
+
+.card-stack .top-card {
+  top: -10px;
+  right: -30px;
+  transform: rotate(10deg);
+  z-index: 2;
+}
+
+.card-stack .middle-card {
+  bottom: 50px;
+  right: -20px;
+  transform: rotate(-5deg);
+  z-index: 1;
+}
+
+.card-stack .bottom-card {
+  bottom: -10px;
+  right: 20px;
+  transform: rotate(12deg);
+  z-index: 0;
+}
+
+.gifttreerightbottom {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+@media (max-width: 768px) {
+  .gift-hero {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .gift-hero-left {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .gift-hero-left h1 {
+    font-size: 24px;
+  }
+
+  .gift-hero-left h2 {
+    font-size: 20px;
+  }
+
+  .gift-hero-left p {
+    font-size: 16px;
+  }
+
+  .gift-hero-left button {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+
+  .gift-hero-right {
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .card-stack {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  .card-stack img {
+    position: static;
+    transform: none !important;
+    width: 100%;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .leaf-top-left,
+  .gifttreerightbottom {
+    display: none;
+  }
+}

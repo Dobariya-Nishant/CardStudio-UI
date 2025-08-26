@@ -1,0 +1,110 @@
+.pricing-section {
+  padding: 40px 20px;
+  position: relative;
+  text-align: center;
+  font-family: "Helvetica Neue", sans-serif;
+}
+
+.pricing-title {
+  font-size: 22px;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+  font-weight: 500;
+  color: #222;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  width: 320px;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: left;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+  position: relative;
+}
+
+.plan-card.free {
+  background-color: #fff7eb;
+}
+
+.plan-card.pro {
+  background-color: #eaffea;
+  background-image: url("https://pngimg.com/uploads/plant/plant_PNG102.png");
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 100px;
+}
+
+.plan-card.business {
+  background-color: #f1ebff;
+}
+
+.plan-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.price span {
+  font-weight: normal;
+}
+
+.desc {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.plan-card ul {
+  padding-left: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.plan-card ul li {
+  margin-bottom: 12px;
+}
+
+.start-btn {
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 6px;
+  background: linear-gradient(to right, #eca8e3, #aecbfa);
+  color: #222;
+  cursor: pointer;
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.leaf-decor {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 120px;
+  z-index: -1;
+}
+
+.true li::before {
+  content: "✔";
+  color: #7be017;
+  margin-right: 8px;
+}
+.true li {
+  list-style: none;
+}

@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+
+.footer {
+  position: relative;
+  background: linear-gradient(to right, #fef6f7, #f5ebfa, #e4f9f2);
+  padding: 60px 20px 40px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  color: #111;
+  text-align: center;
+  overflow: hidden;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+
+.footer h3 {
+  font-weight: 500;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer ul li {
+  margin-bottom: 6px;
+}
+
+.footer-logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-top: 10px;
+  margin-left: 20%;
+}
+
+.logo-card {
+  width: 80px;
+  margin-bottom: 5px;
+}
+
+.logo-links {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.divider {
+  border: none;
+  height: 1px;
+  background-color: #ccc;
+  width: 60%;
+  margin: 30px auto;
+}
+
+.bottom-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 12px;
+  align-items: end;
+  margin-right: 20%;
+  margin-top: -3%;
+}
+
+.social-icons {
+  display: flex;
+  gap: 18px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.flower-left,
+.flower-right {
+  position: absolute;
+  bottom: 0;
+  width: 200px;
+  z-index: 0;
+}
+
+.flower-left {
+  left: 0;
+}
+
+.flower-right {
+  right: 0;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 15px 20px;
+    text-align: center;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .footer-logo-section {
+    align-items: center;
+    margin-left: 0;
+  }
+
+  .logo-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .divider {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .bottom-section {
+    align-items: end;
+    margin-right: 0;
+    margin-top: 10px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .flower-left,
+  .flower-right {
+    width: 120px;
+    bottom: 10px;
+  }
+}
+@media (max-width: 480px) {
+  .logo-links span {
+    font-size: 11px;
+  }
+
+  .footer h3 {
+    font-size: 12px;
+  }
+
+  .footer ul li {
+    font-size: 12px;
+  }
+
+  .social-icons img {
+    width: 24px;
+    height: 24px;
+  }
+}

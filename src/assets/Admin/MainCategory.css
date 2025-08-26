@@ -1,0 +1,118 @@
+.main-category-container {
+  font-family: "Inter", sans-serif;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.add-category-box,
+.all-category-box {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.h2 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  /* font-weight: 600; */
+}
+
+.add-category-box h4,
+.all-category-box h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  /* font-weight: 600; */
+}
+
+label {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-group input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+}
+
+button[type="submit"] {
+  background: linear-gradient(to right, #d1bfff, #8ebeff);
+  color: black;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  opacity: 0.9;
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+thead {
+  background-color: #f5ecff;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.category-delete-btn {
+  background: #ffdfdf;
+  color: #d50000;
+  border: none;
+  padding: 8px;
+  border-radius: 50%;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background-color: #f5ecff;
+  font-weight: bold;
+}

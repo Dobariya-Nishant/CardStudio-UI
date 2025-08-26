@@ -1,0 +1,63 @@
+body {
+  font-family: "Orator Std", "Arial Narrow", monospace;
+  font-weight: 500;
+}
+.template-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: linear-gradient(90deg, #fff9f9, #f7fbff, #fff4fa);
+  /* font-family: "Courier New", Courier, monospace; */
+}
+
+.template-title {
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #222222;
+  margin-bottom: 40px;
+}
+
+.template-carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.arrow-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.template-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+}
+
+.template-carousel img {
+  height: 250px;
+  width: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.view-all-btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #d5baff, #b6dcff);
+  color: #000;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}

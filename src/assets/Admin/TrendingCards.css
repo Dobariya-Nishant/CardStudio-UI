@@ -1,0 +1,87 @@
+.trending-cards-container {
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.add-btn {
+  background: linear-gradient(to right, #c9a5ff, #92b5ff);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.card-table {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  background-color: #f3eaff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.card-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.action-icons button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-icons .view {
+  background-color: #dedafd;
+  color: #000;
+}
+
+.action-icons .edit {
+  background-color: #d2f1ff;
+  color: #000;
+}
+
+.action-icons .delete {
+  background-color: #ffdfdf;
+  color: #000;
+}
