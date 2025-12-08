@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Footer.css";
 import leftflower from "../../assets/leftflower.png";
 import rightflower from "../../assets/rightflower.png";
@@ -17,49 +18,49 @@ const Footer = () => {
                 <div>
                     <h3>Greeting Cards</h3>
                     <ul>
-                        <li>Birthday Cards</li>
-                        <li>Thank You</li>
-                        <li>Anniversary</li>
-                        <li>Holidays</li>
-                        <li>Get Well</li>
-                        <li>New Baby</li>
-                        <li>Business</li>
+                        <li><Link to="/greeting-cards">Birthday Cards</Link></li>
+                        <li><Link to="/greeting-cards">Thank You</Link></li>
+                        <li><Link to="/greeting-cards">Anniversary</Link></li>
+                        <li><Link to="/greeting-cards">Holidays</Link></li>
+                        <li><Link to="/greeting-cards">Get Well</Link></li>
+                        <li><Link to="/greeting-cards">New Baby</Link></li>
+                        <li><Link to="/greeting-cards">Business</Link></li>
                     </ul>
                 </div>
                 <div>
                     <h3>Templates (P2)</h3>
                     <ul>
-                        <li>Logo</li>
-                        <li>Social Media Post</li>
-                        <li>Education</li>
-                        <li>For Work</li>
-                        <li>Video - in phase 2</li>
-                        <li>Marketing</li>
-                        <li>Cards & Invitations</li>
+                        <li><Link to="/greeting-cards">Logo</Link></li>
+                        <li><Link to="/greeting-cards">Social Media Post</Link></li>
+                        <li><Link to="/greeting-cards">Education</Link></li>
+                        <li><Link to="/greeting-cards">For Work</Link></li>
+                        <li><Link to="/greeting-cards">Video - in phase 2</Link></li>
+                        <li><Link to="/greeting-cards">Marketing</Link></li>
+                        <li><Link to="/greeting-cards">Cards & Invitations</Link></li>
                     </ul>
                 </div>
                 <div>
                     <h3>Company</h3>
                     <ul>
-                        <li>About Us</li>
-                        <li>Blog</li>
-                        <li>FAQ</li>
-                        <li>Privacy Policy</li>
-                        <li>Terms and Condition</li>
+                        <li><Link to="/about-us">About US</Link></li>
+                        <li><Link to="/blog">Blog</Link></li>
+                        <li><Link to="/faq">FAQ</Link></li>
+                        <li><Link to="/privacy-policy">Privacy Policy</Link></li>
+                        <li><Link to="/terms-and-condition">Terms and Condition</Link></li>
                     </ul>
                 </div>
                 <div>
                     <h3>Supports</h3>
                     <ul>
-                        <li>Contact Us</li>
-                        <li>Help</li>
-                        <li>Premium Feature</li>
-                        <li>Design Guidelines</li>
+                        <li><Link to="/contact-us">Contact Us</Link></li>
+                        <li><Link to="/help">Help</Link></li>
+                        <li><Link to="/premium-feature">Premium Feature</Link></li>
+                        <li><Link to="/design-guidelines">Design Guidelines</Link></li>
                     </ul>
                 </div>
             </div>
-
-            <hr className="divider" />
+            <hr className="footer-line"></hr>
+            {/* <hr className="divider" /> */}
             <div className="footer-logo-section">
                 <img src={logocard} alt="Card Studio" className="logo-card" />
                 <div className="logo-links">

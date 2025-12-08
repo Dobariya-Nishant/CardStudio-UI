@@ -92,13 +92,12 @@
   scroll-snap-type: x mandatory;
   justify-content: center;
   flex-wrap: nowrap;
-
-  -ms-overflow-style: none; /* IE and Edge */
-  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 .testimonial-cards::-webkit-scrollbar {
-  display: none; /* Chrome, Safari and Opera */
+  display: none;
 }
 
 .testimonial-card {

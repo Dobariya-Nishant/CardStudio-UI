@@ -7,6 +7,7 @@ import CardTemplate from "../../assets/CardTemplate.png"
 import leaftopleft from "../../assets/leaftopleft.png"
 import dotsbottomleft from "../../assets/dotsbottomleft.png"
 
+
 const HowItWorks = () => {
     return (
         <div className="how-it-works-wrapper">
@@ -20,7 +21,7 @@ const HowItWorks = () => {
                     <p className="section-subtitle">Create In 3 Simple Steps</p>
 
                     <div className="step-card">
-                        <div className="icon purple-bg"><img src={card1} alt="Template" /></div>
+                        <div className="step-icon purple-bg"><img src={card1} alt="Template" /></div>
                         <div>
                             <h4>Pick A Template</h4>
                             <p>Select from a variety of stunning designs.</p>
@@ -28,7 +29,7 @@ const HowItWorks = () => {
                     </div>
 
                     <div className="step-card">
-                        <div className="icon purple-bg"><img src={card2} alt="Customize" /></div>
+                        <div className="step-icon purple-bg"><img src={card2} alt="Customize" /></div>
                         <div>
                             <h4>Customise Your Card</h4>
                             <p>Add / Edit text, images, and personal touches.</p>
@@ -36,7 +37,7 @@ const HowItWorks = () => {
                     </div>
 
                     <div className="step-card">
-                        <div className="icon purple-bg"><img src={card3} alt="Download" /></div>
+                        <div className="step-icon purple-bg"><img src={card3} alt="Download" /></div>
                         <div>
                             <h4>Download Or Share</h4>
                             <p>Save your design or send it instantly.</p>

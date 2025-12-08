@@ -1,0 +1,102 @@
+.comingsoon-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 60px;
+  min-height: 50vh;
+}
+
+.comingsoon-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.comingsoon-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1d1d1f;
+  margin-bottom: 20px;
+}
+
+.comingsoon-content p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.email-input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.email-input-box input {
+  flex: 1;
+  padding: 20px 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.email-input-box input:focus {
+  border-color: #a086ff;
+}
+
+.email-input-box button {
+  background: linear-gradient(90deg, #b69fff, #6e5eff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 5px;
+}
+
+.email-input-box button:hover {
+  opacity: 0.9;
+}
+
+.comingsoon-image {
+  /* flex: 1; */
+  display: flex;
+  justify-content: center;
+}
+
+.comingsoon-image img {
+  max-width: 400px;
+  height: auto;
+}
+
+/* ✅ Responsive */
+
+@media (max-width: 900px) {
+  .comingsoon-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .comingsoon-content {
+    margin-bottom: 30px;
+  }
+
+  .comingsoon-image img {
+    max-width: 300px;
+  }
+
+  .email-input-box {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .email-input-box input,
+  .email-input-box button {
+    width: 100%;
+  }
+}

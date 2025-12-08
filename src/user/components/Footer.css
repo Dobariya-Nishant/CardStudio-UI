@@ -1,11 +1,19 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+/* @import url("https://fonts.googleapis.com/css2?family=Inter&display=swap"); */
 
 .footer {
   position: relative;
-  background: linear-gradient(to right, #fef6f7, #f5ebfa, #e4f9f2);
+  /* background: linear-gradient(to right, #fef6f7, #f5ebfa, #e4f9f2); */
+  /* min-height: 400px; */
+  /* width: 100%; */
+  background: radial-gradient(circle at 20% 40%, #f8e9ca -20%, transparent 18%),
+    radial-gradient(circle at 50% 50%, #e5cbff -20%, transparent 28%),
+    radial-gradient(circle at 70% 50%, #a7e9af -20%, transparent 20%),
+    radial-gradient(circle at 90% 50%, #ffc7b9 -20%, transparent 15%);
+  background-blend-mode: screen;
+  border: none;
   padding: 60px 20px 40px;
-  font-family: "Inter", sans-serif;
-  font-size: 13px;
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-size: 16px;
   color: #111;
   text-align: center;
   overflow: hidden;
@@ -21,9 +29,20 @@
 }
 
 .footer h3 {
+  font-family: "Arial Narrow", Arial, sans-serif;
   font-weight: 500;
-  font-size: 13px;
+  font-size: 14px;
   margin-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer a:hover {
+  text-decoration: none;
+  color: black;
 }
 
 .footer ul {
@@ -54,6 +73,13 @@
   gap: 20px;
   font-size: 12px;
   margin-top: 5px;
+}
+
+.footer-line {
+  margin: 30px auto;
+  border: 1px solid;
+  margin-left: 20%;
+  margin-right: 20%;
 }
 
 .divider {

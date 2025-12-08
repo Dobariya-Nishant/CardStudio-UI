@@ -1,0 +1,97 @@
+.container {
+  min-height: 500px;
+  width: 100%;
+  background: radial-gradient(circle at 20% 40%, #f8e9ca -20%, transparent 18%),
+    radial-gradient(circle at 50% 50%, #e5cbff -20%, transparent 28%),
+    radial-gradient(circle at 70% 50%, #a7e9af -20%, transparent 20%),
+    radial-gradient(circle at 90% 50%, #ffc7b9 -20%, transparent 15%);
+
+  background-blend-mode: screen;
+  padding: 70px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: none;
+}
+
+.blog-leaf-top-left {
+  margin-left: -30%;
+  margin-top: -5%;
+}
+
+.blog-featurerightbottom {
+  position: absolute;
+  bottom: -10%;
+  right: 0;
+  width: 10%;
+}
+
+.buygift-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 40px 20px; */
+  font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+.blog-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: -10%;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 15px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.product-card p {
+  font-size: 14px;
+  font-weight: bold;
+  color: #111;
+}
+
+.blog-arrow-btn {
+  background: #f0ecfe;
+  border: none;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-left: auto;
+  margin-top: -10%;
+}
+
+.blog-arrow-btn svg {
+  font-size: 18px;
+  color: #6a4df4;
+}
+
+.blog-arrow-btn:hover {
+  background: #e0d8fc;
+}

@@ -1,0 +1,181 @@
+.help-header h1 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #2c2c2c;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+.help-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 3%;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  /* border-radius: 40px; */
+  padding: 10px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  width: 340px;
+  max-width: 90%;
+}
+
+.search-icon {
+  font-size: 20px;
+  color: #999;
+  margin-right: 10px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+  color: #333;
+  background: transparent;
+}
+
+.search-btn {
+  background: linear-gradient(90deg, #eac6ff, #a7d7ff);
+  border: none;
+  /* border-radius: 40px; */
+  padding: 12px 35px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Decorative images */
+.gifttopleft {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 90px;
+}
+
+.gifttreerightbottom {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 160px;
+}
+
+/* Common Topics Section */
+.common-topics {
+  /* background: linear-gradient(135deg, #fff0f8, #f7f5ff, #eafffa); */
+  padding: 80px 20px;
+  text-align: center;
+  margin-top: -10%;
+}
+
+.common-topics h2 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  text-align: start;
+  margin-left: 13%;
+  /* color: #2c2c2c; */
+  margin-bottom: 40px;
+}
+
+.topics-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.topic-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 15px 25px;
+  min-width: 220px;
+  text-align: start;
+  font-weight: 500;
+  color: #222;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.topic-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-text {
+  font-size: 18px;
+  color: #444;
+}
+
+.contact-link {
+  color: #007bff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+/* Decorative images */
+.gifttopleft {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 90px;
+}
+
+.gifttreerightbottom {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 160px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .help-header h1 {
+    font-size: 30px;
+  }
+
+  .topic-card {
+    min-width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .help-header h1 {
+    font-size: 24px;
+  }
+
+  .topic-card {
+    min-width: 80%;
+  }
+
+  .search-box {
+    width: 90%;
+  }
+
+  .help-search {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .search-btn {
+    width: 90%;
+  }
+}

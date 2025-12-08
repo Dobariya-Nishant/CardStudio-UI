@@ -1,0 +1,76 @@
+.blog-detail-buygift-header {
+  width: 100%;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.blog-detail-buygift-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 40px 20px; */
+  font-family: "Arial Narrow", Arial, sans-serif;
+  margin-top: -5%;
+}
+
+.blog-detail-container {
+  position: relative;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.blog-detail-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.blog-detail-image {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid #eee;
+}
+
+.blog-detail-header {
+  background: white;
+  margin-top: -40px;
+  margin-left: 10%;
+  margin-right: 10%;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+  position: relative;
+}
+
+.blog-detail-header h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.blog-date {
+  display: inline-block;
+  font-size: 14px;
+  color: black;
+  background: #f1e3ff;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.blog-detail-body {
+  padding: 20px;
+}
+
+.blog-detail-body h3 {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.blog-detail-body p {
+  margin-top: 10px;
+  line-height: 1.6;
+  color: #333;
+}

@@ -1,0 +1,141 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"); */
+
+.share-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.share-popup-box {
+  font-family: "Arial", sans-serif;
+  background: #fff;
+  border-radius: 15px;
+  width: 500px;
+  padding: 25px 30px;
+  position: relative;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.share-popup-close {
+  position: absolute;
+  right: 18px;
+  top: 15px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.share-popup-title {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+.share-popup-section {
+  margin: 18px 0;
+}
+
+.design-title {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.design-title .bold {
+  font-weight: 600;
+}
+
+.radio-group {
+  display: flex;
+  gap: 25px;
+  margin: 12px 0 18px;
+  font-size: 14px;
+}
+
+.radio-group input {
+  margin-right: 6px;
+}
+
+.share-link-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.share-link-box input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.copy-btn {
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #c2b5ff, #eacfff);
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.copy-btn:hover {
+  opacity: 0.9;
+}
+
+.sub-title {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.share-social-icons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.share-social-icons div {
+  text-align: center;
+  cursor: pointer;
+}
+
+.share-social-icons img {
+  width: 45px;
+  height: 45px;
+  margin-bottom: 6px;
+}
+
+.share-print img {
+  margin-top: 10px;
+  text-align: 20px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

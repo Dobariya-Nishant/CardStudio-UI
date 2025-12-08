@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { Canvas, FabricImage, IText, Shadow } from "fabric";
 import { filters } from "fabric";
+
 import "../../assets/Admin/CardPreviewPage.css";
 import EditorSidebar from "../cardComponents/cardSidebar/EditorSidebar";
 import EditorToolbar from "../cardComponents/EditorToolbar";
@@ -416,7 +417,6 @@ const CardPreviewPage = () => {
             console.error("Failed to save changes:", error);
         }
     };
-
 
     return (
         <div className="app-container">

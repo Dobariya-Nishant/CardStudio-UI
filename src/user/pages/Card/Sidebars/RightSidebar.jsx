@@ -12,6 +12,7 @@ import ColorPanel from '../Panels/ColorPanel';
 import AnimationPanel from '../Panels/AnimationPanel';
 import EffectPanel from '../Panels/EffectPanel';
 import PositionPanel from '../Panels/PositionPanel';
+import VideoGenerate from '../VideoPanels/VideoGenerate';
 
 
 const RightSidebar = ({ activeSection, canvasRef,
@@ -128,6 +129,9 @@ const RightSidebar = ({ activeSection, canvasRef,
                 setHeight={setHeight}
                 applySize={applySize}
             />;
+            
+        case 'video-generate':
+            return <VideoGenerate />;
         default:
             return null;
     }

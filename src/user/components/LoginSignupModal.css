@@ -51,7 +51,7 @@
   vertical-align: middle;
 }
 
-.divider {
+.dividers {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -61,8 +61,8 @@
   width: 100%;
 }
 
-.divider::before,
-.divider::after {
+.dividers::before,
+.dividers::after {
   content: "";
   flex: 1;
   height: 1px;
@@ -70,7 +70,7 @@
   margin: 0 20px;
 }
 
-.divider span {
+.dividers span {
   background: #fff;
   padding: 0 15px;
   font-weight: 600;
@@ -80,8 +80,8 @@
 
 input[type="email"],
 input[type="password"] {
-  width: 94%;
-  padding: 10px;
+  width: 100%;
+  padding: 20px;
   margin-top: 10px;
   font-size: 16px;
   border-radius: 10px;

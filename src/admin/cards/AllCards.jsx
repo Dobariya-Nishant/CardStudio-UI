@@ -6,7 +6,6 @@ import card1 from '../../assets/Admin/card1.png';
 import API_ENDPOINTS from "../../api/apiConfig";
 import { networkRequest } from '../../utils/networkRequest';
 
-
 const AllCards = () => {
     const navigate = useNavigate();
     const [cardData, setCardData] = useState([]);

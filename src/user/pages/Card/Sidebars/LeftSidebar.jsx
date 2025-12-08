@@ -16,6 +16,7 @@ const LeftSidebar = ({ activeSection, setActiveSection }) => {
         // { id: "draw", label: "Draw", icon: Draw },
         { id: "project", label: "Project", icon: Project },
         { id: "background", label: "Background", icon: Background },
+        { id: "video-generate", label: "AI Video", icon: Background },
     ];
 
     return (
@@ -34,7 +35,7 @@ const LeftSidebar = ({ activeSection, setActiveSection }) => {
                     ))}
                 </ul>
             </div>
-        </aside>
+        </aside >
     );
 };
 

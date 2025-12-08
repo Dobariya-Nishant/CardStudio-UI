@@ -3,10 +3,10 @@ import { env } from "../config/env";
 const BACK_END_URL = env.BACK_END_URL || "http://192.168.0.118:8081";
 
 const API_ENDPOINTS = {
-    LOGIN: `${BACK_END_URL}/api/user/login`,
-    SIGNUP: `${BACK_END_URL}/api/user/sign-up`,
-    GOOGLE_OAUTH: `${BACK_END_URL}/api/user/login/callback/google`,
-    LOGOUT: `${BACK_END_URL}/api/user/logout`,
+    LOGIN: `${BACK_END_URL}/api/auth/login`,
+    SIGNUP: `${BACK_END_URL}/api/auth/sign-up`,
+    GOOGLE_OAUTH: `${BACK_END_URL}/api/auth/login/callback/google`,
+    LOGOUT: `${BACK_END_URL}/api/auth/logout`,
 
     //ADMIN API
     AD_LOGIN: `${BACK_END_URL}/api/auth/login`,

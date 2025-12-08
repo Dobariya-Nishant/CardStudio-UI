@@ -7,7 +7,8 @@ const colorOptions = [
     "#DC143C", "#DAA520", "#32CD32", "#1E90FF", "#8A2BE2", "#FF1493", "#FF4500", "#FFD700",
     "#8B4513", "#ADFF2F", "#4169E1", "#6A5ACD", "#C71585", "#5C4033", "#FFC107",
     "#006400", "#191970", "#800000", "#A0522D", "#FFFF00", "#2E8B57", "#000080",
-    "#8B008B", "#B22222", "#3D2B1F", "#FFFFE0", "#228B22", "#0047AB", "#4B0082", "#6A0DAD"
+    "#8B008B", "#B22222", "#3D2B1F", "#FFFFE0", "#228B22", "#0047AB", "#4B0082", "#6A0DAD",
+    "#E56C6C", "#C1682B", "#E2A747",
 ];
 
 const ColorPanel = ({ canvas, selectedColor, setSelectedColor, selectedObject }) => {

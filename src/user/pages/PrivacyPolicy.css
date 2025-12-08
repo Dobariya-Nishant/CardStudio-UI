@@ -1,0 +1,156 @@
+.privacy-policy {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+  margin-top: -5%;
+}
+
+.privacy-container {
+  background: linear-gradient(
+    to bottom right,
+    #fffafc,
+    #fdf4ff,
+    #f3e8ff,
+    #e0f7fa
+  );
+  padding: 60px 20px;
+  min-height: 100vh;
+  position: relative;
+}
+
+.buygift-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* .buygift-header h1 {
+  font-size: 2.2rem;
+  font-weight: 500;
+  color: #222;
+} */
+
+.gifttreerightbottom {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 120px;
+  opacity: 0.7;
+}
+
+.privacy-content {
+  /* max-width: 950px; */
+  margin: 0 auto;
+  background: #ffffffb0;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  color: #222;
+  line-height: 1.7;
+  margin-top: -5%;
+}
+
+.intro-text {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.privacy-content h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 30px;
+  color: #111;
+}
+
+.privacy-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+  color: #222;
+}
+
+.privacy-content ul {
+  list-style: none;
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.privacy-content li {
+  position: relative;
+  margin-bottom: 10px;
+  font-size: 14.5px;
+  color: #444;
+  padding-left: 28px;
+}
+
+.privacy-content li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  background-image: url("../../assets/listicon.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 1024px) {
+  .privacy-content {
+    max-width: 90%;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .privacy-container {
+    padding: 40px 15px;
+  }
+
+  .buygift-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .privacy-content {
+    padding: 25px;
+  }
+
+  .privacy-content h2 {
+    font-size: 16px;
+  }
+
+  .privacy-content h3 {
+    font-size: 15px;
+  }
+
+  .privacy-content li,
+  .intro-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-container {
+    padding: 30px 10px;
+  }
+
+  .buygift-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .privacy-content {
+    padding: 20px;
+  }
+
+  .gifttreerightbottom {
+    width: 80px;
+  }
+
+  .privacy-content h2 {
+    font-size: 15px;
+  }
+
+  .privacy-content li {
+    font-size: 13.5px;
+  }
+}

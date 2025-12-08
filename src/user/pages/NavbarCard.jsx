@@ -10,6 +10,7 @@ import Text from "../../assets/GreetingCard/Text.png"
 import Draw from "../../assets/GreetingCard/Draw.png"
 import Project from "../../assets/GreetingCard/Project.png"
 import Background from "../../assets/GreetingCard/Background.png"
+import AIVideo from "../../assets/GreetingCard/AIVideo.png"
 
 import logocard from "../../assets/logocard.png"
 import menu from "../../assets/menu.png"
@@ -23,7 +24,7 @@ import dropdown from "../../assets/dropdown.png"
 import privieweye from "../../assets/privieweye.png"
 
 
-const NavbarCard = ({ activeSection, setActiveSection }) => {
+const NavbarCard = ({ activeSection, setActiveSection, onShareClick }) => {
     //const [activeSection, setActiveSection] = useState("template");
     const menuItems = [
         { id: "template", label: "Templates", icon: Templates },
@@ -33,6 +34,7 @@ const NavbarCard = ({ activeSection, setActiveSection }) => {
         // { id: "draw", label: "Draw", icon: Draw },
         { id: "project", label: "Project", icon: Project },
         { id: "background", label: "Background", icon: Background },
+        { id: "video-generate", label: "AI Video", icon: AIVideo },
     ];
 
     const [showMenu, setShowMenu] = useState(false);
@@ -79,10 +81,10 @@ const NavbarCard = ({ activeSection, setActiveSection }) => {
                                 <li><Link to="/">Home</Link></li>
                                 <li><Link to="/template">Template(P2)</Link></li>
                                 <li><Link to="/greeting-cards">Greetings Cards</Link></li>
-                                <li>Trending</li>
-                                <li>Pricing</li>
-                                <li>Manage Your Event</li>
-                                <li>Buy A Gift</li>
+                                <li><Link to="/trending">Trending</Link></li>
+                                <li><Link to="/pricing"></Link>Pricing</li>
+                                <li><Link to="/manage-event"></Link>Manage Your Event</li>
+                                <li><Link to="/buy-gift"></Link>Buy A Gift</li>
                             </ul>
                         </div>
                     )}
@@ -113,7 +115,7 @@ const NavbarCard = ({ activeSection, setActiveSection }) => {
                 </button>
                 <button className="download-btn">Download</button> */}
                 <button className="customise-btn">Upgrade to Premium</button>
-                <button className="share-btn">
+                <button className="share-btn" onClick={onShareClick}>
                     <img src={sharemini} alt="share" />Share
                 </button>
                 <button

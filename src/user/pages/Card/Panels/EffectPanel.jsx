@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Shadow } from 'fabric';
+import { Shadow, Group } from 'fabric';
 
 const EffectPanel = ({ canvasRef }) => {
 
@@ -15,8 +15,53 @@ const EffectPanel = ({ canvasRef }) => {
         { label: "Glitch", style: "glitch", preview: "AB" },
         { label: "Neon", style: "neon", preview: "AB" },
         { label: "Background", style: "background", preview: "ABC" },
-        // { label: "Curve", style: "curve", preview: "ABCD" },
+        //{ label: "Curve", style: "curve", preview: "ABCD" },
     ];
+
+    const createCurvedTextGroup = (canvasRef, activeObject) => {
+        const canvas = canvasRef.current;
+        const text = activeObject.text;
+        if (!text) return;
+
+        const radius = 120;
+        const startAngle = -90;
+        const angleStep = 180 / text.length;
+
+        const chars = [];
+        for (let i = 0; i < text.length; i++) {
+            const char = text[i];
+            const angle = startAngle + i * angleStep;
+            const rad = (angle * Math.PI) / 180;
+
+            const x = radius * Math.cos(rad);
+            const y = radius * Math.sin(rad);
+
+            const letter = new Text(char, {
+                left: x,
+                top: y,
+                fontSize: activeObject.fontSize,
+                fontFamily: activeObject.fontFamily,
+                fill: activeObject.fill,
+                originX: "center",
+                originY: "center",
+                angle: angle + 90,
+            });
+
+            chars.push(letter);
+        }
+
+        const curvedGroup = new Group(chars, {
+            left: activeObject.left,
+            top: activeObject.top,
+            originX: "center",
+            originY: "center",
+        });
+
+        canvas.remove(activeObject);
+        canvas.add(curvedGroup);
+        canvas.setActiveObject(curvedGroup);
+        canvas.renderAll();
+    };
 
     const handleTextEffectClick = (style) => {
         setSelectedEffect(style);
@@ -132,7 +177,7 @@ const EffectPanel = ({ canvasRef }) => {
                     activeObject.canvas.renderAll();
                     break;
                 // case "curve":
-                //     createCurvedTextGroup(canvas, activeObject);
+                //     createCurvedTextGroup(canvasRef, activeObject);
                 //     break;
                 default:
                     break;
@@ -142,7 +187,6 @@ const EffectPanel = ({ canvasRef }) => {
     };
     return (
         <>
-
             <div className="effect-panel">
                 <h4 className="title">Text Effect</h4>
                 <div className="effects-grid">

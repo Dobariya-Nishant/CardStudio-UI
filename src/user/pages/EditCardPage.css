@@ -189,15 +189,15 @@
 } */
 
 .canvas-container-wrapper {
-  width: 60%;
-  height: 90vh;
-  overflow: auto;
+  /* width: 60%; */
+  /* height: 90vh; */
+  /* overflow: auto; */
   /* border: 1px solid #ccc; */
   /* border: 1px solid #ccc;
   background-color: #f9f9f9; */
   margin-left: 10%;
   position: absolute;
-  left: 40%;
+  left: 45%;
 }
 
 .zoom-control {
@@ -324,7 +324,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 96vw;
+  width: 100vw;
   padding: 10px 20px;
   background: #fff;
   border-bottom: 1px solid #eee;
@@ -343,6 +343,7 @@
   flex: 1;
   flex-wrap: wrap;
   justify-content: center;
+  margin-right: -15%;
 }
 
 .topbar-right button {

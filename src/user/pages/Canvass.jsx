@@ -1,6 +1,6 @@
 import { useState, useEffect, useImperativeHandle, forwardRef, useRef } from "react";
 import { useCard } from "../../context/cardContext";
-import { Canvas, FabricImage, IText, util } from "fabric"; //FabricObject
+import { Canvas, FabricImage, IText, util } from "fabric";
 import { v4 as uuidv4 } from "uuid";
 
 const Canvass = forwardRef((props, ref) => {
@@ -115,11 +115,11 @@ const Canvass = forwardRef((props, ref) => {
         top: 100,
         fontSize: 24,
         fill: "#000000",
+
         fontFamily: "Arial",
         //fontFamily: props.selectedFont || "Arial",
         // underline: true,
       });
-
 
       // text.on('mousedown', () => { window.open("https://www.instagram.com/cricketgullyofficial/p/DH0QloVhcy6/", '_blank'); }) 
 
@@ -398,7 +398,6 @@ const Canvass = forwardRef((props, ref) => {
     reader.readAsDataURL(file);
     e.target.value = '';
   };
-
 
   return (
     <div className=""

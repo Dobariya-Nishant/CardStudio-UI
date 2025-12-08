@@ -15,12 +15,12 @@ const Navbar = () => {
             </div>
             <ul className={`nav-links ${isMenuOpen ? "show" : ""}`}>
                 <li><Link to="/">Home</Link></li>
-                <li><Link to="/template">Template (P2)</Link></li>
+                <li><Link to="/ai-videos">AI Videos</Link></li>
                 <li><Link to="/greeting-cards">Greeting Cards</Link></li>
                 <li><Link to="/trending">Trending</Link></li>
                 <li><Link to="/pricing">Pricing</Link></li>
                 <li><Link to="/manage-event">Manage Your Event</Link></li>
-                <li><Link to="/buy-gift">Buy A Gift</Link></li>
+                <li><Link to="/buy-gift">Gifts</Link></li>
             </ul>
         </div>
     );

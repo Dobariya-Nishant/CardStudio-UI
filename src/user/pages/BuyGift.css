@@ -1,0 +1,341 @@
+/* .container {
+  background: radial-gradient(circle at 90% 90%, #f9d07a, transparent 90%),
+    radial-gradient(circle at 100% 100%, #e5cbff, transparent 100%),
+    radial-gradient(circle at 70% 70%, #a7e9af, transparent 70%),
+    radial-gradient(circle at 70% 70%, #ffc7b9, transparent 90%);
+} */
+
+/* background: radial-gradient(circle at 20% 20%, #fef6f7, transparent 60%),
+    radial-gradient(circle at 80% 30%, #f5ebfa, transparent 60%),
+    radial-gradient(circle at 30% 80%, #e4f9f2, transparent 60%),
+    radial-gradient(circle at 70% 90%, #fdf6f0, transparent 70%); */
+/* margin-bottom: 40px; */
+
+/* .container_old {
+  background: linear-gradient(to bottom, #f9d07a, #e5cbff, #a7e9af, #ffc7b9);
+} */
+
+/* .container {
+  height: 400px;
+  background: linear-gradient(
+    to right bottom,
+    #f9d07a,
+    #e5cbff,
+    #a7e9af,
+    #ffc7b9
+  );
+} */
+
+/* .container {
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(to top, #f8e9ca, #dec7f5, #d4f5d9, #f8d4cb);
+  background: linear-gradient(to right, #f9d07a, #e5cbff, #a7e9af, #ffc7b9);
+  background-repeat: no-repeat;
+  background-size: cover;
+} */
+
+/* .container1 {
+  background: radial-gradient(ellipse at top, #f8e9ca, transparent),
+    radial-gradient(ellipse at bottom, #a7e9af, transparent),
+    radial-gradient(ellipse at left, #e5cbff, transparent),
+    radial-gradient(ellipse at right, #ffc7b9, transparent);
+  background-blend-mode: screen;
+} */
+
+/* .container11 {
+  background-image: linear-gradient(
+    to 270deg,
+    #f8e9ca,
+    #f0e8c0,
+    #e5e7b7,
+    #d6e8b1,
+    #c4e8ae,
+    #aaeabb,
+    #90ebcb,
+    #76ebdf,
+    #71e7fe,
+    #92e0ff,
+    #bed5ff,
+    #e5cbff
+  );
+} */
+
+.container {
+  min-height: 400px;
+  width: 100%;
+  background: radial-gradient(circle at 20% 40%, #f8e9ca -20%, transparent 18%),
+    radial-gradient(circle at 50% 50%, #e5cbff -20%, transparent 28%),
+    radial-gradient(circle at 70% 50%, #a7e9af -20%, transparent 20%),
+    radial-gradient(circle at 90% 50%, #ffc7b9 -20%, transparent 15%);
+
+  /* background: radial-gradient(circle at 20% 30%, #f8e9ca 0%, transparent 40%),
+    radial-gradient(circle at 80% 20%, #a7e9af 0%, transparent 70%),
+    radial-gradient(circle at 50% 50%, #e5cbff 0%, transparent 70%),
+    radial-gradient(circle at 90% 90%, #ffc7b9 0%, transparent 90%); */
+
+  background-blend-mode: screen;
+  /* background-color: #fdf6ec; */
+  padding: 70px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: none;
+}
+
+/* .container123 {
+  min-height: 400px;
+  width: 100%;
+  background: linear-gradient(
+      to right,
+      #f9d07a 0%,
+      #e5cbff 33%,
+      #a7e9af 66%,
+      #ffc7b9 100%
+    ),
+    radial-gradient(circle at 30% 10%, #f8e9ca 0%, rgba(248, 233, 202, 0) 60%),
+    radial-gradient(circle at 80% 20%, #a7e9af 0%, rgba(167, 233, 175, 0) 70%),
+    radial-gradient(circle at 50% 50%, #e5cbff 0%, rgba(229, 203, 255, 0) 70%),
+    radial-gradient(circle at 90% 90%, #ffc7b9 0%, rgba(255, 199, 185, 0) 90%);
+  background-blend-mode: screen;
+  padding: 70px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: none;
+} */
+
+/* .container4 {
+  height: 400px;
+  width: 100%;
+  background: linear-gradient(to bottom, #f8e9ca, #dec7f5, #d4f5d9, #f8d4cb),
+    linear-gradient(to right, #a7e9af, #e5cbff, #f9d07a, #ffc7b9, #ffffff),
+    linear-gradient(to bottom, #a7e9af, #e5cbff, #f9d07a, #ffc7b9, #ffffff);
+} */
+
+.buygift-header {
+  width: 100%;
+  text-align: center;
+  padding: 100px 20px;
+  /* background: linear-gradient(
+    /* 135deg, to right,
+    #fef6f7,
+    #f5ebfa,
+    #e4f9f2,
+    #fdf6f0,
+    #f0f7fe
+  ); */
+  /* background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite; */
+  /* background: radial-gradient(circle at 20% 20%, #fef6f7, transparent 60%),
+    radial-gradient(circle at 80% 30%, #f5ebfa, transparent 60%),
+    radial-gradient(circle at 30% 80%, #e4f9f2, transparent 60%),
+    radial-gradient(circle at 70% 90%, #fdf6f0, transparent 70%);
+  margin-bottom: 40px; */
+}
+
+.buygift-header h1 {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #222222;
+  font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+.buygift-header p {
+  font-size: 18px;
+  color: #666;
+  font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+/* @keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+} */
+
+/* Filters */
+.filters-dropdown {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.filters-dropdown select {
+  padding: 6px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.gifttreerightbottom {
+  position: absolute;
+  top: 20%;
+  right: -10px;
+}
+
+.buygift-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 40px 20px; */
+  font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 15px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.product-card p {
+  font-size: 14px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* Pagination */
+.pagination {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.pagination button {
+  border: none;
+  background: #f0f0f0;
+  margin: 0 6px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: linear-gradient(to right, #fef6f7, #f5ebfa, #e4f9f2);
+  font-weight: bold;
+}
+
+/* .buygift-container {
+  padding: 40px;
+  text-align: center;
+  font-family: "Arial Narrow", Arial, sans-serif;
+}
+
+.buygift-header {
+  background: radial-gradient(circle at top, #fef6f7, #f5ebfa, #e4f9f2);
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.buygift-header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.buygift-header p {
+  font-size: 14px;
+  color: #666;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filters select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.product-card p {
+  font-size: 14px;
+  font-weight: bold;
+  color: #222;
+}
+
+.pagination {
+  margin: 30px 0;
+}
+
+.pagination button {
+  border: none;
+  background: #f0f0f0;
+  margin: 0 5px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: linear-gradient(to right, #fef6f7, #f5ebfa, #e4f9f2);
+  font-weight: bold;
+} */

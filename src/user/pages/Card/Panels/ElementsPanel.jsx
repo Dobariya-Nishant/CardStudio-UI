@@ -24,197 +24,214 @@ const LINE_TYPES = [
 const shapesList = [
     {
         name: "Square",
-        type: "rect",
-        render: () => <div style={{ width: 24, height: 24, background: "#000" }} />
+        type: "Shape",
+        subType: "rect",
+        render: () => <div style={{ width: 24, height: 24, background: "#ce1818ff" }} />
     },
     {
         name: "Rounded Rectangle",
-        type: "rounded-rect",
-        render: () => <div style={{ width: 24, height: 20, borderRadius: 6, background: "#000" }} />
+        type: "Shape",
+        subType: "rounded-rect",
+        render: () => <div style={{ width: 24, height: 20, borderRadius: 6, background: "#ce1818ff" }} />
     },
     {
         name: "Circle",
-        type: "circle",
-        render: () => <div style={{ width: 24, height: 24, borderRadius: "50%", background: "#000" }} />
+        type: "Shape",
+        subType: "circle",
+        render: () => <div style={{ width: 24, height: 24, borderRadius: "50%", background: "#ce1818ff" }} />
     },
     {
         name: "Triangle",
-        type: "triangle",
+        type: "Shape",
+        subType: "triangle",
         render: () => (
             <div style={{
                 width: 0, height: 0,
                 borderLeft: "12px solid transparent",
                 borderRight: "12px solid transparent",
-                borderBottom: "24px solid black"
+                borderBottom: "24px solid black",
+                background: "#ce1818ff",
             }} />
         )
     },
     {
         name: "Inverted Triangle",
-        type: "inv-triangle",
+        type: "Shape",
+        subType: "inv-triangle",
         render: () => (
             <div style={{
                 width: 0, height: 0,
                 borderLeft: "12px solid transparent",
                 borderRight: "12px solid transparent",
-                borderTop: "24px solid black"
+                borderTop: "24px solid black",
+                background: "#ce1818ff",
             }} />
         )
     },
     {
         name: "Diamond",
-        type: "diamond",
+        type: "Shape",
+        subType: "diamond",
         render: () => (
             <div style={{
                 width: 20,
                 height: 20,
-                background: "#000",
+                background: "#ce1818ff",
                 transform: "rotate(45deg)"
             }} />
         )
     },
     {
         name: "Pentagon",
-        type: "pentagon",
+        type: "Shape",
+        subType: "pentagon",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <polygon points="50,0 100,38 81,100 19,100 0,38" fill="black" />
+                <polygon points="50,0 100,38 81,100 19,100 0,38" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Hexagon",
-        type: "hexagon",
+        type: "Shape",
+        subType: "hexagon",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <polygon points="50,0 93,25 93,75 50,100 7,75 7,25" fill="black" />
+                <polygon points="50,0 93,25 93,75 50,100 7,75 7,25" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Heptagon",
-        type: "heptagon",
+        type: "Shape",
+        subType: "heptagon",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <polygon points="50,0 90,30 80,80 50,100 20,80 10,30" fill="black" />
+                <polygon points="50,0 90,30 80,80 50,100 20,80 10,30" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Octagon",
-        type: "octagon",
+        type: "Shape",
+        subType: "octagon",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <polygon points="30,0 70,0 100,30 100,70 70,100 30,100 0,70 0,30" fill="black" />
+                <polygon points="30,0 70,0 100,30 100,70 70,100 30,100 0,70 0,30" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Star 4 Point",
-        type: "star4",
-        render: () => <div style={{ fontSize: 18 }}>✦</div>
+        type: "Shape",
+        subType: "star4",
+        render: () => <div style={{ fontSize: 18, color: "#ce1818ff" }}>✦</div>
     },
     {
         name: "Star 5 Point",
-        type: "star5",
-        render: () => <div style={{ fontSize: 18 }}>★</div>
+        type: "Shape",
+        subType: "star5",
+        render: () => <div style={{ fontSize: 18, color: "#ce1818ff" }}>★</div>
     },
     {
         name: "Star 6 Point",
-        type: "star6",
-        render: () => <div style={{ fontSize: 18 }}>✶</div>
+        type: "Shape",
+        subType: "star6",
+        render: () => <div style={{ fontSize: 18, color: "#ce1818ff" }}>✶</div>
     },
     {
         name: "Starburst",
-        type: "starburst",
+        type: "Shape",
+        subType: "starburst",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="45" fill="black" />
+                <circle cx="50" cy="50" r="45" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Scallop",
-        type: "scallop",
+        type: "Shape",
+        subType: "scallop",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="40" stroke="black" strokeDasharray="5,5" fill="black" />
+                <circle cx="50" cy="50" r="40" stroke="black" strokeDasharray="5,5" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Arrow Right",
-        type: "arrow-right",
-        render: () => <div style={{ fontSize: 20 }}>➡</div>
+        type: "Shape",
+        subType: "arrow-right",
+        render: () => <div style={{ fontSize: 20, color: "#ce1818ff" }}>➡</div>
     },
     {
         name: "Arrow Left",
-        type: "arrow-left",
-        render: () => <div style={{ fontSize: 20 }}>⬅</div>
+        type: "Shape",
+        subType: "arrow-left",
+        render: () => <div style={{ fontSize: 20, color: "#ce1818ff" }}>⬅</div>
     },
     {
         name: "Arrow Up",
-        type: "arrow-up",
-        render: () => <div style={{ fontSize: 20 }}>⬆</div>
+        type: "Shape",
+        subType: "arrow-up",
+        render: () => <div style={{ fontSize: 20, color: "#ce1818ff" }}>⬆</div>
     },
     {
         name: "Arrow Down",
-        type: "arrow-down",
-        render: () => <div style={{ fontSize: 20 }}>⬇</div>
+        type: "Shape",
+        subType: "arrow-down",
+        render: () => <div style={{ fontSize: 20, color: "#ce1818ff" }}>⬇</div>
     },
     {
         name: "Capsule",
-        type: "capsule",
-        render: () => <div style={{ width: 28, height: 14, borderRadius: "999px", background: "#000" }} />
+        type: "Shape",
+        subType: "capsule",
+        render: () => <div style={{ width: 28, height: 14, borderRadius: "999px", background: "#ce1818ff" }} />
     },
     {
         name: "Chevron",
-        type: "chevron",
+        type: "Shape",
+        subType: "chevron",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <polygon points="0,50 50,0 100,50 50,100" fill="black" />
+                <polygon points="0,50 50,0 100,50 50,100" fill="#ce1818ff" />
             </svg>
         )
     },
     {
-        name: "Cross",
-        type: "cross",
-        render: () => <div style={{ fontSize: 18 }}>✚</div>
-    },
-    {
-        name: "Plus",
-        type: "plus",
-        render: () => <div style={{ fontSize: 18 }}>➕</div>
-    },
-    {
         name: "Heart",
-        type: "heart",
+        type: "Shape",
+        subType: "heart",
         render: () => <div style={{ fontSize: 18 }}>❤️</div>
     },
     {
         name: "Trapezoid",
-        type: "trapezoid",
+        type: "Shape",
+        subType: "trapezoid",
         render: () => (
             <svg width="30" height="20">
-                <polygon points="5,20 25,20 20,0 10,0" fill="black" />
+                <polygon points="5,20 25,20 20,0 10,0" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Half Circle",
-        type: "half-circle",
+        type: "Shape",
+        subType: "half-circle",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <path d="M100,100 A50,50 0 0,0 0,100 Z" fill="black" />
+                <path d="M100,100 A50,50 0 0,0 0,100 Z" fill="#ce1818ff" />
             </svg>
         )
     },
     {
         name: "Rounded Bottom",
-        type: "bottom-round",
+        type: "Shape",
+        subType: "bottom-round",
         render: () => (
             <svg width="24" height="24" viewBox="0 0 100 100">
-                <path d="M0,0 H100 V70 Q50,100 0,70 Z" fill="black" />
+                <path d="M0,0 H100 V70 Q50,100 0,70 Z" fill="#ce1818ff" />
             </svg>
         )
     }
@@ -228,102 +245,196 @@ const ElementsPanel = ({ canvasRef }) => {
 
     const toggleShapes = () => setShowAllShapes(!showAllShapes);
 
-    const addShapeToCanvas = (type) => {
+    const addShapeToCanvas = (subType) => {
         const canvas = canvasRef.current?.getCanvas?.();
         if (!canvas) return;
         let shape = null;
-        switch (type) {
+        switch (subType) {
             case "rect":
-                shape = new Rect({ width: 100, height: 100, fill: "#000", left: 100, top: 100 });
-                break;
-            case "rect-wide":
-                shape = new Rect({ width: 150, height: 60, fill: "#000", left: 100, top: 100 });
-                break;
-            case "circle":
-                shape = new Circle({ radius: 50, fill: "#000", left: 100, top: 100 });
-                break;
-            case "triangle":
-                shape = new Triangle({ width: 100, height: 100, fill: "#000", left: 100, top: 100 });
-                break;
-            case "line":
-                shape = new Line([100, 100, 200, 100], { stroke: "#000", strokeWidth: 4 });
-                break;
-            case "ellipse":
-                shape = new Ellipse({ rx: 60, ry: 40, fill: "#000", left: 100, top: 100 });
-                break;
-            case "arrow-right":
-                shape = new Path("M0 50 L80 50 L60 30 M80 50 L60 70", {
-                    fill: "",
-                    stroke: "#000",
-                    strokeWidth: 5,
-                    left: 100,
-                    top: 100
+                shape = new Rect({
+                    width: 100, height: 100,
+                    fill: "#ce1818ff", left: 100, top: 100
                 });
-                break;
-            case "star":
-                shape = new Path("M 50 15 L 61 35 L 85 35 L 66 50 L 72 72 L 50 60 L 28 72 L 34 50 L 15 35 L 39 35 Z", {
-                    fill: "#000",
-                    left: 100,
-                    top: 100,
-                    scaleX: 0.8,
-                    scaleY: 0.8
-                });
-                break;
-            case "heart":
-                shape = new Path("M272.701,0c-76.822,0-139.281,62.459-139.281,139.281c0,76.822,139.281,178.719,139.281,178.719s139.281-101.897,139.281-178.719 C411.982,62.459,349.523,0,272.701,0z", {
-                    fill: "#000",
-                    scaleX: 0.1,
-                    scaleY: 0.1,
-                    left: 100,
-                    top: 100
-                });
-                break;
-            case "pentagon":
-                shape = new Polygon([
-                    { x: 50, y: 0 },
-                    { x: 100, y: 38 },
-                    { x: 81, y: 100 },
-                    { x: 19, y: 100 },
-                    { x: 0, y: 38 },
-                ], { fill: "#000", left: 100, top: 100 });
-                break;
-            case "hexagon":
-                shape = new Polygon([
-                    { x: 50, y: 0 },
-                    { x: 93, y: 25 },
-                    { x: 93, y: 75 },
-                    { x: 50, y: 100 },
-                    { x: 7, y: 75 },
-                    { x: 7, y: 25 },
-                ], { fill: "#000", left: 100, top: 100 });
-                break;
-
-            case "trapezoid":
-                shape = new Polygon([
-                    { x: 30, y: 0 },
-                    { x: 70, y: 0 },
-                    { x: 100, y: 100 },
-                    { x: 0, y: 100 },
-                ], { fill: "#000", left: 100, top: 100 });
                 break;
 
             case "rounded-rect":
                 shape = new Rect({
-                    width: 100,
-                    height: 60,
-                    rx: 15,
-                    ry: 15,
-                    fill: "#000",
-                    left: 100,
-                    top: 100
+                    width: 120, height: 80,
+                    rx: 20, ry: 20,
+                    fill: "#ce1818ff", left: 100, top: 100
+                });
+                break;
+
+            case "circle":
+                shape = new Circle({
+                    radius: 50,
+                    fill: "#ce1818ff", left: 100, top: 100
+                });
+                break;
+
+            case "triangle":
+                shape = new Triangle({
+                    width: 100, height: 100,
+                    fill: "#ce1818ff", left: 100, top: 100
+                });
+                break;
+
+            case "inv-triangle":
+                shape = new Polygon(
+                    [{ x: 0, y: 100 }, { x: 50, y: 0 }, { x: 100, y: 100 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "diamond":
+                shape = new Polygon(
+                    [{ x: 50, y: 0 }, { x: 100, y: 50 }, { x: 50, y: 100 }, { x: 0, y: 50 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "pentagon":
+                shape = new Polygon(
+                    [{ x: 50, y: 0 }, { x: 100, y: 38 }, { x: 81, y: 100 }, { x: 19, y: 100 }, { x: 0, y: 38 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "hexagon":
+                shape = new Polygon(
+                    [{ x: 50, y: 0 }, { x: 93, y: 25 }, { x: 93, y: 75 }, { x: 50, y: 100 }, { x: 7, y: 75 }, { x: 7, y: 25 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "heptagon":
+                shape = new Polygon(
+                    [{ x: 50, y: 0 }, { x: 90, y: 30 }, { x: 80, y: 80 }, { x: 50, y: 100 }, { x: 20, y: 80 }, { x: 10, y: 30 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "octagon":
+                shape = new Polygon(
+                    [{ x: 30, y: 0 }, { x: 70, y: 0 }, { x: 100, y: 30 }, { x: 100, y: 70 },
+                    { x: 70, y: 100 }, { x: 30, y: 100 }, { x: 0, y: 70 }, { x: 0, y: 30 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "star4":
+                shape = new Path("M50 0 L100 50 L50 100 L0 50 Z", {
+                    fill: "#ce1818ff", left: 100, top: 100
+                });
+                break;
+
+            case "star5":
+                shape = new Path(
+                    "M 50,0 L 61,35 L 98,35 L 68,57 L 79,91 L 50,70 L 21,91 L 32,57 L 2,35 L 39,35 Z",
+                    { fill: "#ce1818ff", scaleX: 1, scaleY: 1, left: 100, top: 100 }
+                );
+                break;
+
+            case "star6":
+                shape = new Path(
+                    "M50,0 L100,25 L75,75 L25,75 L0,25 Z M50,100 L75,25 L25,25 Z",
+                    { fill: "#ce1818ff", scaleX: 1, scaleY: 1, left: 100, top: 100 }
+                );
+                break;
+
+            case "starburst":
+                shape = new Circle({
+                    radius: 50,
+                    fill: "#ce1818ff", left: 100, top: 100
+                });
+                break;
+
+            case "scallop":
+                shape = new Circle({
+                    radius: 50,
+                    fill: "#ce1818ff", stroke: "black",
+                    strokeDashArray: [5, 5],
+                    left: 100, top: 100
+                });
+                break;
+
+            case "capsule":
+                shape = new Rect({
+                    width: 120, height: 50,
+                    rx: 50, ry: 50,
+                    fill: "#ce1818ff", left: 100, top: 100
+                });
+                break;
+                
+
+            case "chevron":
+                shape = new Polygon(
+                    [{ x: 0, y: 50 }, { x: 50, y: 0 }, { x: 100, y: 50 }, { x: 50, y: 100 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "heart":
+                shape = new Path(
+                    "M272.7,0c-76.8,0-139.3,62.5-139.3,139.3c0,76.8,139.3,178.7,139.3,178.7s139.3-101.9,139.3-178.7C411.9,62.5,349.5,0,272.7,0z",
+                    { fill: "#ce1818ff", scaleX: 0.1, scaleY: 0.1, left: 100, top: 100 }
+                );
+                break;
+
+            case "trapezoid":
+                shape = new Polygon(
+                    [{ x: 30, y: 0 }, { x: 70, y: 0 }, { x: 100, y: 100 }, { x: 0, y: 100 }],
+                    { fill: "#ce1818ff", left: 100, top: 100 }
+                );
+                break;
+
+            case "half-circle":
+                shape = new Path("M100,100 A50,50 0 0,0 0,100 Z", {
+                    fill: "#ce1818ff", scaleX: 2, scaleY: 2, left: 100, top: 100
+                });
+                break;
+
+            case "bottom-round":
+                shape = new Path("M0,0 H100 V70 Q50,100 0,70 Z", {
+                    fill: "#ce1818ff", scaleX: 1.5, scaleY: 1.5, left: 100, top: 100
+                });
+                break;
+
+            case "arrow-right":
+                shape = new Path("M0 50 L80 50 L60 30 M80 50 L60 70", {
+                    stroke: "#ce1818ff", fill: "", strokeWidth: 5,
+                    left: 100, top: 100
+                });
+                break;
+
+            case "arrow-left":
+                shape = new Path("M80 50 L0 50 L20 30 M0 50 L20 70", {
+                    stroke: "#ce1818ff", fill: "", strokeWidth: 5,
+                    left: 100, top: 100
+                });
+                break;
+
+            case "arrow-up":
+                shape = new Path("M50 0 L30 20 L70 20 Z M50 20 L50 100", {
+                    stroke: "#ce1818ff", fill: "#ce1818ff",
+                    strokeWidth: 2, left: 100, top: 100
+                });
+                break;
+
+            case "arrow-down":
+                shape = new Path("M50 100 L30 80 L70 80 Z M50 0 L50 80", {
+                    stroke: "#ce1818ff", fill: "#ce1818ff",
+                    strokeWidth: 2, left: 100, top: 100
                 });
                 break;
 
             default:
-                console.log("Shape not implemented yet");
+                console.log("Shape not implemented:", subType);
                 return;
         }
         if (shape) {
+            shape.customType = "Shape";
+            shape.subType = subType;
             canvas.add(shape);
             canvas.setActiveObject(shape);
             canvas.renderAll();
@@ -365,7 +476,7 @@ const ElementsPanel = ({ canvasRef }) => {
         });
     };
 
-    const addLineToCanvas = (type) => {
+    const addLineToCanvas = (subType) => {
         const canvas = canvasRef.current?.getCanvas?.();
         if (!canvas) return;
 
@@ -373,6 +484,11 @@ const ElementsPanel = ({ canvasRef }) => {
             stroke: 'black',
             strokeWidth: 2,
             selectable: true,
+        });
+
+        line.set({
+            type: "Line",
+            subType: subType,
         });
 
         const triangle = new Triangle({
@@ -386,7 +502,7 @@ const ElementsPanel = ({ canvasRef }) => {
             originY: 'center',
         });
 
-        switch (type) {
+        switch (subType) {
             case 'solid':
             case 'solid-2':
                 break;
@@ -624,7 +740,7 @@ const ElementsPanel = ({ canvasRef }) => {
                             <div
                                 key={index}
                                 className="shape-box"
-                                onClick={() => addShapeToCanvas(shape.type)}
+                                onClick={() => addShapeToCanvas(shape.subType)}
                                 title={shape.name}
                             >
                                 {shape.render()}

@@ -68,7 +68,7 @@ const PricingPlans = () => {
                 </div>
             </div>
 
-            <img src={leafImg} alt="Leaf Decoration" className="leaf-decor" />
+            {/* <img src={leafImg} alt="Leaf Decoration" className="leaf-decor" /> */}
         </div>
     );
 };

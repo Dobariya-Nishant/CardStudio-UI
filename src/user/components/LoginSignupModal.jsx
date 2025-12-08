@@ -7,12 +7,41 @@ import API_ENDPOINTS from "../../api/apiConfig";
 import { networkRequest } from "../../utils/networkRequest";
 import { useNavigate } from "react-router-dom";
 
+import { AuthTypeEnum } from "../../enums/oauth";
+import { env } from "../../config/env";
+
 const LoginSignupModal = ({ isOpen, onClose, isLoginMode, toggleMode }) => {
     const navigate = useNavigate();
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
     const [error, setError] = useState("");
     const [isFormValid, setIsFormValid] = useState(true);
+
+    function googleOauthURL(userType) {
+        const rootUrl = "https://accounts.google.com/o/oauth2/v2/auth";
+
+        const options = {
+            redirect_uri:
+                env.GOOGLE_REDIRECT_URL || "http://localhost:3000/auth/callback",
+            client_id:
+                env.GOOGLE_CLIENT_ID ||
+                "274136206982-naj76ba4l49nqieh60ce0o4lkep704n3.apps.googleusercontent.com",
+            response_type: "code",
+            state: JSON.stringify({
+                authType: AuthTypeEnum.GOOGLE,
+            }),
+            scope: [
+                "https://www.googleapis.com/auth/userinfo.profile",
+                "https://www.googleapis.com/auth/userinfo.email",
+            ].join(" "),
+        };
+
+        const qs = new URLSearchParams(options);
+
+        const url = `${rootUrl}?${qs.toString()}`;
+
+        window.location.href = url;
+    }
 
     useEffect(() => {
         if (isOpen) {
@@ -44,21 +73,31 @@ const LoginSignupModal = ({ isOpen, onClose, isLoginMode, toggleMode }) => {
         setError("");
         setIsFormValid(true);
         try {
-            const endpoint = isLoginMode ? API_ENDPOINTS.LOGIN : API_ENDPOINTS.SIGNUP;
-            const response = await networkRequest("POST", endpoint, {
+            const payload = isLoginMode ? API_ENDPOINTS.LOGIN : API_ENDPOINTS.SIGNUP;
+            const response = await networkRequest("POST", payload, {
                 email,
                 password,
             });
+            console.log(response);
 
-            if (response.statusCode === 200) {
-                console.log("Auth successful", response.data);
-                if (!response?.data?.session?.token) {
-                    throw new Error("Token not found!");
+            if (response.statusCode === 200 && response?.data?.accesstoken) {
+                console.log("Login successful", response.data);
+                if (isLoginMode) {
+                    localStorage.setItem("token", response.data.accesstoken);
+                    localStorage.setItem("userData", JSON.stringify(response.data));
+                    navigate("/");
+                    onClose();
                 }
-                localStorage.setItem("token", response.data.session.token);
-                localStorage.setItem("user", JSON.stringify(response.data));
+            }
+            if (response.statusCode === 201) {
+                localStorage.setItem("token", response.data.accesstoken);
+                localStorage.setItem("userData", JSON.stringify(response.data));
                 navigate("/");
                 onClose();
+                //toggleMode(true);
+                setEmail("");
+                setPassword("");
+                setError("");
             }
         } catch (error) {
             console.error("Auth error:", error);
@@ -83,11 +122,18 @@ const LoginSignupModal = ({ isOpen, onClose, isLoginMode, toggleMode }) => {
                 <button className="close-btn" onClick={onClose}>X</button>
                 <h2 className="login">{isLoginMode ? "LOG IN" : "SIGN UP"}</h2>
                 <div className="social-login">
-                    <button className="google"> <img src={google} alt="Google" />Log in with Google</button>
+                    <button
+                        className="google"
+                        onClick={() => googleOauthURL(AuthTypeEnum.GOOGLE)}
+                    >
+                        <img src={google} alt="Google" />
+                        Log in with Google
+                    </button>
                     <button className="facebook"> <img src={facebooks} alt="facebook" />Log in with Facebook</button>
                     <button className="apple"> <img src={apple} alt="apple" />Log in with Apple</button>
+                    <button className="card-studio" style={{ backgroundColor: "black", color: "#FFF" }}>Log in with Card Studio</button>
                 </div>
-                <div className="divider">
+                <div className="dividers">
                     <span>OR log in with Email</span>
                 </div>
                 <input
@@ -112,7 +158,8 @@ const LoginSignupModal = ({ isOpen, onClose, isLoginMode, toggleMode }) => {
                     {isLoginMode
                         ? "Don’t have an account? "
                         : "Have an account? "}
-                    <span onClick={toggleMode}>
+                    {/* <span onClick={toggleMode}> */}
+                    <span onClick={() => toggleMode(!isLoginMode)}>
                         {isLoginMode ? "Sign up for free." : "Log in."}
                     </span>
                 </p>

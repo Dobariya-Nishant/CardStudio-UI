@@ -8,14 +8,15 @@ import API_ENDPOINTS from "../../api/apiConfig";
 const Topbar = ({ onLoginClick }) => {
     const navigate = useNavigate();
     const token = localStorage.getItem("token");
-    const user = JSON.parse(localStorage.getItem("user"));
+    const userData = JSON.parse(localStorage.getItem("userData"));
+    const email = userData?.user?.email || userData?.email || "info@greetingscards.com";
 
     const handleLogout = async () => {
         try {
             const response = await networkRequest("DELETE", API_ENDPOINTS.LOGOUT);
             if (response.statusCode === 200 || response.statusCode === 201) {
                 localStorage.removeItem("token");
-                localStorage.removeItem("user");
+                localStorage.removeItem("userData");
                 localStorage.setItem("logoutMessage", "You have successfully logged out!");
                 navigate("/");
             } else {
@@ -35,7 +36,7 @@ const Topbar = ({ onLoginClick }) => {
                     📞 <span className="hide-on-mobile">+1 (012) 345 - 6789</span>
                 </span>
                 <span>
-                    ✉️ <span className="hide-on-mobile">{user?.email || "info@greetingscards.com"}</span>
+                    ✉️ <span className="hide-on-mobile">{email}</span>
                 </span>
             </div>
             <div className="logo">
@@ -45,7 +46,7 @@ const Topbar = ({ onLoginClick }) => {
                 {!token && (
                     <button className="login-btn" onClick={onLoginClick}>Login</button>
                 )}
-                {token && user && (
+                {token && userData && (
                     <button className="login-btn" onClick={handleLogout}>Logout</button>
                 )}
                 <button className="upgrade-btn">Upgrade to Premium</button>
@@ -55,4 +56,3 @@ const Topbar = ({ onLoginClick }) => {
 };
 
 export default Topbar;
-

@@ -41,7 +41,7 @@ const imageToolbar = [
     { label: "", img: Duplicate, actionKey: "Duplicate" },
     { label: "", img: Delete, actionKey: "Delete" },
     { label: "", img: Lock },
-    
+
 ];
 
 

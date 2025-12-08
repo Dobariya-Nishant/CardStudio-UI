@@ -7,6 +7,7 @@
   font-size: 14px;
   border-bottom: 1px solid #eee;
   color: #333;
+  flex-wrap: nowrap;
 }
 
 .contact-info {
@@ -47,28 +48,6 @@
   cursor: pointer;
 }
 
-/* @media (max-width: 768px) {
-  .topbar {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 10px 20px;
-    text-align: left;
-    gap: 10px;
-  }
-
-  .contact-info {
-    justify-content: flex-start;
-    flex-wrap: wrap;
-  }
-
-  .actions {
-    justify-content: flex-start;
-  }
-
-  .logo img {
-    height: 30px;
-  }
-} */
 @media (max-width: 1200px) {
   .hide-on-mobile {
     display: none;
@@ -81,7 +60,7 @@
   }
 }
 
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
   .hide-on-mobile {
     display: none;
   }
@@ -111,5 +90,157 @@
   .upgrade-btn {
     font-size: 12px;
     padding: 5px 10px;
+  }
+} */
+
+@media (max-width: 768px) {
+  .hide-on-mobile {
+    display: none;
+  }
+
+  .topbar {
+    padding: 8px 10px;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .contact-info {
+    gap: 8px;
+    margin-left: 0; /* margin hata diya */
+    font-size: 12px;
+  }
+
+  .actions {
+    margin-right: 0; /* margin hata diya */
+    gap: 5px;
+  }
+
+  .logo img {
+    height: 25px;
+  }
+
+  .login-btn,
+  .upgrade-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}
+
+.topbar {
+  background: #fdfdfd;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.logo {
+  flex: 0 0 auto;
+  text-align: center;
+}
+
+.logo img {
+  height: 28px;
+  max-width: 100px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.login-btn {
+  padding: 6px 12px;
+  color: #000;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.upgrade-btn {
+  padding: 8px 14px;
+  border: none;
+  font-weight: bold;
+  border-radius: 6px;
+  background: linear-gradient(to right, #eca8e3, #aecbfa);
+  color: #222;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* 🔹 Mobile screens */
+@media (max-width: 768px) {
+  .topbar {
+    padding: 8px 12px;
+  }
+
+  .contact-info {
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .logo img {
+    height: 22px;
+    max-width: 70px;
+  }
+
+  .actions {
+    gap: 6px;
+  }
+
+  .login-btn,
+  .upgrade-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info {
+    font-size: 10px;
+    gap: 5px;
+  }
+
+  .logo {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .logo img {
+    height: 20px;
+    max-width: 60px;
+  }
+
+  .login-btn,
+  .upgrade-btn {
+    font-size: 10px;
+    padding: 3px 6px;
   }
 }

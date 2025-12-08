@@ -56,7 +56,6 @@ const UploadPanel = ({ canvas, selectedObject }) => {
       );
       if (response.statusCode === 200) {
         setStorage(response.data.urls || []);
-        //console.log("URL", response.data.urls);
       } else {
         console.error("Failed to fetch storage:", response.message);
       }
